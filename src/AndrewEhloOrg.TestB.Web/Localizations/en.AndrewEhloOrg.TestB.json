@@ -1,0 +1,24 @@
+{
+  "TestB": {
+    "blades": {
+      "hello-world": {
+        "title": "Hello world blade"
+      }
+    }
+  },
+  "permissions": {
+    "test-b:access": "Open TestB menu",
+    "test-b:create": "Create TestB related data",
+    "test-b:read": "View TestB related data",
+    "test-b:update": "Update TestB related data",
+    "test-b:delete": "Delete TestB related data"
+  },
+  "settings": {
+    "TestB": {
+      "Enabled": {
+        "title": "TestB Enabled",
+        "description": "TestB Enabled setting"
+      }
+    }
+  }
+}
